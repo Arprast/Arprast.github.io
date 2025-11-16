@@ -1,0 +1,24 @@
+/* Global Settings */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8f9fa;
+}
+
+/* Hero Section */
+.hero {
+    height: 85vh;
+    background: url('https://images.unsplash.com/photo-1511578314322-379afb476865') 
+        center/cover no-repeat;
+    display: flex;
+    align-items: center;
+}
+
+/* Card Style */
+.card {
+    border-radius: 15px;
+    transition: transform .2s;
+}
+
+.card:hover {
+    transform: scale(1.03);
+}
